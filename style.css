@@ -1,0 +1,257 @@
+body {
+    background-color: #333533;
+    color: #fff;
+    overflow-x: hidden;
+}
+
+#myBtn {
+  display: none;
+  position: fixed;
+  bottom: 20px;
+  right: 30px;
+  z-index: 99;
+  border: none;
+  outline: none;
+  background-color: #574949;
+  color: white;
+  cursor: pointer;
+  padding: 15px;
+  border-radius: 10px;
+  font-size: 18px;
+}
+
+#myBtn:hover {
+  background-color: #555;
+}
+
+.header-with-bg {
+    position: relative;
+    z-index: 2;
+    display: inline-block;
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 10px 20px;
+    color: #333533;
+}
+
+.header-bg-image {
+    position: absolute;
+    top: 35px;
+    left: 0;
+    z-index: 1;
+    width: 100vw;
+    max-width: 100%;
+    height: 300px;
+    opacity: 0.7;
+}
+
+/* nav {
+    background-color: #4CAF50;
+} */
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    top: 0;
+    width: 100%;
+}
+
+nav li {
+    display: inline-block;
+}
+
+nav a {
+    text-decoration: none;
+    color: inherit;
+    padding: 10px 20px;
+}
+
+nav a:hover {
+    background-color: #25e9f0;
+    border-radius: 4px;
+    color: black;
+}
+
+div>img {
+    float: right;
+    margin-left: 15px;
+    width: auto;
+    height: 300px;
+}
+
+/* h2 {
+    text-align: center;
+    margin-bottom: 30px;
+} */
+
+#profile ul li {
+    margin: 20px 0;
+}
+
+.simple-profile-pic {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    vertical-align: middle;
+    margin-right: 15px;
+    border: 2px solid #25e9f0;
+    transition: transform 0.3s ease;
+}
+
+.team-members {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+details {
+    background-color: #2a2a2a;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+details:hover {
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+    transform: translateY(-2px);
+}
+
+summary {
+    padding: 15px 20px;
+    cursor: pointer;
+    font-weight: bold;
+    color: #fff;
+    list-style: none;
+    position: relative;
+    transition: background-color 0.3s ease;
+}
+
+summary:hover {
+    background-color: #3a3a3a;
+}
+
+summary::-webkit-details-marker {
+    display: none;
+}
+
+summary:after {
+    content: '▼';
+    position: absolute;
+    right: 20px;
+    transition: transform 0.3s ease;
+    color: #25e9f0;
+}
+
+details[open] > summary:after {
+    transform: rotate(180deg);
+}
+
+.member-details {
+    padding: 15px 20px;
+    background-color: #333;
+    border-top: 1px solid #444;
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.member-details p {
+    margin: 10px 0;
+    line-height: 1.5;
+    color: #ddd;
+}
+
+/* Contact Section */
+.contact-section {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.contact-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.contact-method {
+    background: #2a2a2a;
+    border-radius: 12px;
+    padding: 25px;
+    width: 100%;
+    max-width: 300px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #3a3a3a;
+}
+
+.contact-method:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    border-color: #25e9f0;
+}
+
+.contact-icon {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    color: #25e9f0;
+}
+
+.contact-method h3 {
+    color: #fff;
+    margin-bottom: 15px;
+    font-size: 1.4rem;
+}
+
+.contact-link {
+    color: #25e9f0;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+    word-break: break-all;
+    display: inline-block;
+    padding: 5px 0;
+}
+
+.contact-link:hover {
+    color: #1ac7ce;
+    text-decoration: underline;
+}
+
+.contact-method p {
+    color: #ddd;
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .contact-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .contact-method {
+        max-width: 100%;
+    }
+}
+
+footer p {
+    text-align: center;
+    padding: 20px 0;
+    color: #aaa;
+    font-size: 0.9rem;
+}
